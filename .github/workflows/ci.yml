@@ -8,7 +8,6 @@ on:
 
 permissions:
   contents: read
-  security-events: write
 
 jobs:
   backend-and-security-tests:
@@ -21,7 +20,7 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r backend/requirements.txt
       - name: Run unit, security, integration, and e2e tests
-        run: pytest tests -v
+        run: python -m pytest tests -v
       - name: Run Unbroken Security Scanner Self-Scan
         run: python -m scripts.self_scan
 
