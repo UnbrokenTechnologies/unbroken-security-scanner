@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    "source_code",
+    "secret",
+    "dependency",
+    "configuration",
+    "infrastructure",
+    "web_passive",
+    "api",
+    "database",
+    "supabase",
+    "auth_authz",
+    "mobile",
+    "windows",
+    "payment",
+    "erp"
+  ],
+  "default_exclusions": ["node_modules", ".next", "dist", "build", ".git", ".venv", "__pycache__"]
+}

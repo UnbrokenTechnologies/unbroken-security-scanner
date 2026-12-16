@@ -1,0 +1,6 @@
+{
+  "name": "@unbroken/report-templates",
+  "version": "1.0.0",
+  "private": true,
+  "main": "default-template.json"
+}

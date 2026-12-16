@@ -1,0 +1,13 @@
+$ErrorActionPreference = "Stop"
+Write-Host "=== Optional Open-Source Scanner Installation Guide ===" -ForegroundColor Cyan
+Write-Host "This script does NOT execute unverified third-party installation scripts automatically."
+Write-Host "Recommended official Windows commands (verify SHA256 checksums for manual downloads):"
+Write-Host "  1. Bandit (Python SAST):       .\.venv\Scripts\pip.exe install bandit"
+Write-Host "  2. pip-audit (Python SCA):     .\.venv\Scripts\pip.exe install pip-audit"
+Write-Host "  3. Checkov (IaC):              .\.venv\Scripts\pip.exe install checkov"
+Write-Host "  4. Gitleaks (Secrets):         winget install Gitleaks.Gitleaks"
+Write-Host "  5. Trivy (SCA/Misconfig):      winget install AquaSecurity.Trivy"
+Write-Host "  6. Syft (SBOM):                winget install Anchore.Syft"
+Write-Host "  7. OSV-Scanner:                scoop install osv-scanner"
+Write-Host "  8. Hadolint:                   scoop install hadolint"
+Write-Host "  9. Semgrep CE / MobSF:         Use WSL2 or Docker (docker pull semgrep/semgrep)"

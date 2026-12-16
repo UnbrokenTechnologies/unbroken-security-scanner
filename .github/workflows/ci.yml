@@ -1,0 +1,37 @@
+name: Unbroken Security Scanner CI & Self-Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  backend-and-security-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: pip install -r backend/requirements.txt
+      - name: Run unit, security, integration, and e2e tests
+        run: pytest tests -v
+      - name: Run Unbroken Security Scanner Self-Scan
+        run: python -m scripts.self_scan
+
+  frontend-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install
+      - run: npm run build
+      - run: npm --workspace=apps/web run test

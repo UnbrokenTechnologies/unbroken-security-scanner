@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #0f172a;
+  --border-subtle: #e2e8f0;
+}
+
+.dark {
+  --bg-page: #090f1e;
+  --bg-card: #111827;
+  --text-main: #f1f5f9;
+  --border-subtle: #1e293b;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}

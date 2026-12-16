@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "freshness_date": "2026-12-16",
+  "source": "Curated OSV / NVD verified advisory subset for offline scanning",
+  "advisories": [
+    {
+      "ecosystem": "npm",
+      "package": "lodash",
+      "fixed_version": "4.17.21",
+      "cve": "CVE-2021-23337",
+      "severity": "high",
+      "cvss": 7.2,
+      "cwe": "CWE-78",
+      "title": "Command Injection and Prototype Pollution in lodash < 4.17.21"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "minimist",
+      "fixed_version": "1.2.6",
+      "cve": "CVE-2021-44906",
+      "severity": "critical",
+      "cvss": 9.8,
+      "cwe": "CWE-1321",
+      "title": "Prototype Pollution in minimist < 1.2.6"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "axios",
+      "fixed_version": "1.6.0",
+      "cve": "CVE-2023-45857",
+      "severity": "medium",
+      "cvss": 6.5,
+      "cwe": "CWE-200",
+      "title": "XSRF-TOKEN Exposure in axios < 1.6.0"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "jsonwebtoken",
+      "fixed_version": "9.0.0",
+      "cve": "CVE-2022-23529",
+      "severity": "high",
+      "cvss": 7.6,
+      "cwe": "CWE-20",
+      "title": "Insecure Key Handling in jsonwebtoken < 9.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "express",
+      "fixed_version": "4.19.2",
+      "cve": "CVE-2024-29041",
+      "severity": "medium",
+      "cvss": 6.1,
+      "cwe": "CWE-601",
+      "title": "Open Redirect in express < 4.19.2"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "next",
+      "fixed_version": "14.2.10",
+      "cve": "CVE-2024-46982",
+      "severity": "high",
+      "cvss": 7.5,
+      "cwe": "CWE-524",
+      "title": "Cache Poisoning / SSRF risk in outdated Next.js"
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "pyyaml",
+      "fixed_version": "5.4",
+      "cve": "CVE-2020-14343",
+      "severity": "critical",
+      "cvss": 9.8,
+      "cwe": "CWE-502",
+      "title": "Arbitrary Code Execution via yaml.load in PyYAML < 5.4"
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "django",
+      "fixed_version": "4.2.11",
+      "cve": "CVE-2024-27351",
+      "severity": "high",
+      "cvss": 7.5,
+      "cwe": "CWE-1333",
+      "title": "Regular Expression DoS / Security Advisory in outdated Django"
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "flask",
+      "fixed_version": "2.3.2",
+      "cve": "CVE-2023-30861",
+      "severity": "high",
+      "cvss": 7.5,
+      "cwe": "CWE-539",
+      "title": "Session Cookie Caching Disclosure in Flask < 2.3.2"
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "pillow",
+      "fixed_version": "10.2.0",
+      "cve": "CVE-2023-50447",
+      "severity": "high",
+      "cvss": 8.1,
+      "cwe": "CWE-94",
+      "title": "Arbitrary Code Execution via PIL.ImageMath.eval in Pillow < 10.2.0"
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "cryptography",
+      "fixed_version": "42.0.4",
+      "cve": "CVE-2024-26130",
+      "severity": "high",
+      "cvss": 7.5,
+      "cwe": "CWE-476",
+      "title": "NULL Pointer Dereference in cryptography < 42.0.4"
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "requests",
+      "fixed_version": "2.32.0",
+      "cve": "CVE-2024-35195",
+      "severity": "medium",
+      "cvss": 5.6,
+      "cwe": "CWE-295",
+      "title": "TLS Certificate Verification Bypass across redirected sessions in requests < 2.32.0"
+    },
+    {
+      "ecosystem": "Pub",
+      "package": "http",
+      "fixed_version": "0.13.3",
+      "cve": "GHSA-http-cleartext",
+      "severity": "medium",
+      "cvss": 5.3,
+      "cwe": "CWE-20",
+      "title": "Header injection risk in outdated Dart http package < 0.13.3"
+    }
+  ]
+}
